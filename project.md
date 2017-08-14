@@ -5,7 +5,7 @@ You will learn JavaScript’s object oriented programming features to write eloq
 Inside the app.js file, you will need to implement the Player and the Enemy classes, using Object-Oriented JavaScript. Part of the code for the Enemy is provided to you, and you will need to complete the following:
 
  - The Enemy function, which initiates the Enemy by:
-	- [ ] Loading the image by setting this.sprite to the appropriate image in the image folder (already provided)
+	- [x] Loading the image by setting this.sprite to the appropriate image in the image folder (already provided)
 	- [ ] Setting the Enemy initial location (you need to implement)
 	- [ ] Setting the Enemy speed (you need to implement)
 
